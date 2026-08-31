@@ -1,0 +1,25 @@
+{
+  "project": "BhashaLearn AI",
+  "problem_id": "SIH26042",
+  "supported_languages": [
+    "English",
+    "Telugu",
+    "Hindi",
+    "Tamil",
+    "Kannada",
+    "Malayalam",
+    "Bengali",
+    "Marathi"
+  ],
+  "demo_lesson": "Water changes into vapor when heated.",
+  "features": [
+    "Real-time speech capture",
+    "Vernacular translation",
+    "Child-friendly simplification",
+    "Text-to-speech",
+    "AI quiz generation",
+    "AI tutor",
+    "Lesson studio",
+    "Progress analytics"
+  ]
+}

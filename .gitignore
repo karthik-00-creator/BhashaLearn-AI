@@ -1,0 +1,66 @@
+# ==========================================
+# BhashaLearn AI Hackathon - Git Ignore
+# ==========================================
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+
+# Frontend build
+dist/
+build/
+.next/
+.nuxt/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# VS Code
+.vscode/
+
+# Other IDEs
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary / backup files
+*.tmp
+*.temp
+*.bak
+*~
+# Duplicate / cleaned project copy
+BhashaLearn-AI-Hackathon-CLEAN/
+
+# Backup source files
+*_backup.py
+*_backup.jsx
+*.backup
+*.before_encoding_fix

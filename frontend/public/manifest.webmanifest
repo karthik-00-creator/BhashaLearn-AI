@@ -1,0 +1,10 @@
+
+{
+  "name": "BhashaLearn AI",
+  "short_name": "BhashaLearn",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f6fb",
+  "theme_color": "#6658e8",
+  "description": "AI-powered multilingual mother-tongue learning platform."
+}
